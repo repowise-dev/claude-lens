@@ -1,10 +1,9 @@
 # Lens for Claude Code
 
-> **Experimental and not maintained.** Lens is a Claude Code mod that came out
-> of the [Repowise](https://github.com/repowise-dev/repowise) project. It used
-> to ship inside the Repowise Claude Code plugin and now lives here on its own.
-> It is not supported, gets no updates, and may stop working with a future
-> Claude Code release. Issues and pull requests are not monitored.
+> **Experimental.** Lens is a Claude Code mod that came out of the
+> [Repowise](https://github.com/repowise-dev/repowise) project. It used to ship
+> inside the Repowise Claude Code plugin and now lives here on its own. Expect
+> rough edges and changes as Claude Code's mod support evolves.
 
 Lens draws what the Repowise index knows into Claude Code while Claude works:
 the file Claude is on and how many files depend on it, margin notes under edits,
