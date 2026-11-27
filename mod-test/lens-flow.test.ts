@@ -5,7 +5,7 @@
 import { expect, test } from 'claude-code/testing'
 
 const PANE = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'Pane',
   surface: 'terminal',
   requestId: 'lens',

@@ -153,7 +153,7 @@ describe("/lens routing and tabs", () => {
 
 describe("the Ask field", () => {
   const submit = (d: { $: ModApi }, value: string, kind = "submit") =>
-    hooks["ui.input:lens-ask"]!(d.$, { plugin: "repowise", element: "lens-ask", kind, value }, async (e) => ({ element: e.element, value: e.value }));
+    hooks["ui.input:lens-ask"]!(d.$, { plugin: "lens", element: "lens-ask", kind, value }, async (e) => ({ element: e.element, value: e.value }));
 
   it("Enter starts the lookup in the ui.input hook; the field's own closure does nothing", async () => {
     const d = await session();

@@ -3,7 +3,7 @@
 import { expect, test } from 'claude-code/testing'
 
 const BAND = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'AbovePrompt',
   surface: 'terminal',
   viewport: { columns: 100, rows: 30 },
@@ -101,7 +101,7 @@ test("Lens leaves every permission decision to Claude Code, its own lookups incl
 })
 
 const SPINNER = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'Spinner',
   surface: 'terminal',
   props: { word: 'Sauteing', message: null, suffix: '…', mode: 'tool-use' },
@@ -159,7 +159,7 @@ const AUGMENT_EDIT =
   '[repowise] packages/core/src/repowise/core/analysis/dead_code/analyzer.py has been bug-fixed 53x in the last 6 months, last today (bug magnet); mostly in _member_is_used.'
 
 const TOOL_ROW = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'ToolUse',
   surface: 'terminal',
   requestId: 'toolu_01edit',
@@ -215,7 +215,7 @@ const DISTILLED =
 
 function bashResult(stdout: string) {
   return {
-    plugin: 'repowise',
+    plugin: 'lens',
     component: 'ToolResult',
     surface: 'terminal',
     props: { tool_use_id: 'toolu_01bash', tool: 'Bash', output: { stdout, stderr: '', interrupted: false }, isErrored: false },

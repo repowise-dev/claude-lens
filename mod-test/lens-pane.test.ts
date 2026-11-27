@@ -4,7 +4,7 @@
 import { expect, test } from 'claude-code/testing'
 
 const PANE = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'Pane',
   surface: 'terminal',
   requestId: 'lens',
@@ -13,7 +13,7 @@ const PANE = {
 } as const
 
 const BAND = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'AbovePrompt',
   surface: 'terminal',
   viewport: { columns: 100, rows: 30 },

@@ -930,7 +930,7 @@ export function register(on: On, options: PluginOptions = {}): void {
   on("ui.render", { component: "Pane" }, onPane);
   on("command.run", { command: "lens" }, onLensCommand);
   // Literals, so the static check reads the matcher: this plugin's Ask field (ASK_KEY).
-  on("ui.input", { plugin: "repowise", element: "lens-ask" }, onAskInput);
+  on("ui.input", { plugin: "lens", element: "lens-ask" }, onAskInput);
   // The brief is only offered: nothing here hooks `session.compact`.
   on("classic.PostCompact", onPostCompact);
   on("tool.call", onToolCall);

@@ -5002,7 +5002,7 @@ function register(on, options = {}) {
   on("ui.render", { component: "AbovePrompt" }, onBand);
   on("ui.render", { component: "Pane" }, onPane);
   on("command.run", { command: "lens" }, onLensCommand);
-  on("ui.input", { plugin: "repowise", element: "lens-ask" }, onAskInput);
+  on("ui.input", { plugin: "lens", element: "lens-ask" }, onAskInput);
   on("classic.PostCompact", onPostCompact);
   on("tool.call", onToolCall);
   on("ui.render", { component: "Spinner" }, onSpinner);

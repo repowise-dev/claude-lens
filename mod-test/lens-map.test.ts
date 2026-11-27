@@ -8,7 +8,7 @@ const ROOT = 'C:\\work\\django'
 const SHA = 'e78991410b78391bc07a4b5010b273dfec814ff6'
 const LOCK = { pid: 4242, host: '127.0.0.1', port: 7411, url: 'http://127.0.0.1:7411', ui_port: null, server_version: '0.54.0', started_at: '2026-10-03T09:00:00Z' }
 const PANE = {
-  plugin: 'repowise',
+  plugin: 'lens',
   component: 'Pane',
   surface: 'terminal',
   requestId: 'lens',
