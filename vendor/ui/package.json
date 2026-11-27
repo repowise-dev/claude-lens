@@ -1,0 +1,11 @@
+{
+  "name": "@repowise-dev/ui",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Vendored from github.com/repowise-dev/repowise so Lens builds on its own. Do not edit here.",
+  "type": "module",
+  "exports": {
+    "./brand": "./src/brand.ts",
+    "./lib/format": "./src/lib/format.ts"
+  }
+}

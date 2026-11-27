@@ -136,6 +136,7 @@ describe("reply summaries over recorded replies", () => {
 describe("activities", () => {
   it("names Repowise tools from its three server name forms only; everything else by its own name", () => {
     expect(repowiseTool("mcp__plugin_repowise_repowise__get_context")).toBe("get_context");
+    expect(repowiseTool("mcp__plugin_lens_repowise__get_why")).toBe("get_why");
     expect(repowiseTool("mcp__repowise__get_answer")).toBe("get_answer");
     expect(repowiseTool("mcp__claude_ai_Repowise__get_why")).toBe("get_why");
     expect(repowiseTool("MCP__REPOWISE__get_risk")).toBe("get_risk");

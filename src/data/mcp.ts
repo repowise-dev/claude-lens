@@ -15,8 +15,17 @@ import { withTimeout } from "./transport";
 export const LENS_TOOLS = ["get_context", "get_change_risk", "get_why", "get_answer"] as const;
 export type LensTool = (typeof LENS_TOOLS)[number];
 
-/** Both spellings of this plugin's server seen at runtime; Lens calls no other. */
-const PLUGIN_SERVER_FORMS: readonly string[] = ["plugin:repowise:repowise", "plugin_repowise_repowise"];
+/**
+ * Both spellings of the plugin's own server seen at runtime, as the Repowise
+ * plugin (where Lens used to ship) and as this repo's `lens` plugin. Lens
+ * calls no other.
+ */
+const PLUGIN_SERVER_FORMS: readonly string[] = [
+  "plugin:repowise:repowise",
+  "plugin_repowise_repowise",
+  "plugin:lens:repowise",
+  "plugin_lens_repowise",
+];
 
 const DEFAULT_TIMEOUT_MS = 10_000;
 

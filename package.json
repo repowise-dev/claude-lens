@@ -1,9 +1,13 @@
 {
-  "name": "@repowise-dev/claude-mod",
+  "name": "claude-lens",
   "version": "0.1.0",
   "private": true,
-  "description": "Repowise Lens: the Claude Code mod source. build:mod writes the loadable bundle into plugins/claude-code/hooks/lens/.",
+  "description": "Lens, an experimental Claude Code mod from the Repowise project. Not maintained.",
+  "license": "AGPL-3.0",
   "type": "module",
+  "workspaces": [
+    "vendor/*"
+  ],
   "scripts": {
     "type-check": "tsc --noEmit",
     "test": "vitest run --coverage",
@@ -16,11 +20,18 @@
     "@repowise-dev/api-client": "*",
     "@repowise-dev/types": "*",
     "@repowise-dev/ui": "*",
+    "@types/d3-hierarchy": "^3.1.7",
     "@types/node": "^26.1.0",
     "@vitest/coverage-v8": "4.1.12",
     "d3-hierarchy": "^3.1.2",
     "esbuild": "^0.28.1",
     "typescript": "^5.6.0",
-    "vitest": "^4.1.11"
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "vite": "^7.3.7"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   }
 }

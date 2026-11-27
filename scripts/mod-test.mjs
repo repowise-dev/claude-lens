@@ -1,6 +1,6 @@
 // Runs mod-test/*.test.ts under `claude plugin test` against the committed
-// bundle. The tests go into a temporary copy of plugins/claude-code so they
-// never ship with the plugin. Needs the `claude` CLI (>= 2.1.287) on PATH.
+// bundle. The tests go into a temporary copy of plugin/ so they never ship
+// with the plugin. Needs the `claude` CLI (>= 2.1.287) on PATH.
 
 import { spawnSync } from "node:child_process";
 import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const pkg = resolve(here, "..");
-const plugin = resolve(pkg, "../../plugins/claude-code");
+const plugin = resolve(pkg, "plugin");
 
 const work = mkdtempSync(join(tmpdir(), "lens-mod-test-"));
 const copy = join(work, "claude-code");

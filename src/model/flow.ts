@@ -28,7 +28,7 @@ const COMMAND_CHARS = 2_000;
 const MAX_HIT_PATHS = 200;
 
 /** Tool names of the Repowise MCP servers: a user-level one, the plugin's, the hosted connector. */
-const REPOWISE_TOOL = /^mcp__(?:repowise|plugin_repowise_repowise|claude_ai_repowise)__(\w+)$/i;
+const REPOWISE_TOOL = /^mcp__(?:repowise|plugin_repowise_repowise|plugin_lens_repowise|claude_ai_repowise)__(\w+)$/i;
 /** Lens's own MCP calls fire tool events too; they are not Claude's steps. */
 const OWN_CALL_PREFIX = "toolu_plugin_";
 

@@ -9,11 +9,11 @@ export function fixture(name: string): string {
 }
 
 /**
- * A golden line shared with the Python tests (tests/fixtures/lens): they
- * assert the real formatters write it, these assert Lens reads it.
+ * A golden line copied from the Repowise test fixtures (test/fixtures/lens):
+ * the line the Repowise CLI writes, which Lens reads.
  */
 export function golden(name: string): string {
-  return readFileSync(resolve(__dirname, "../../../tests/fixtures/lens", name), "utf8");
+  return readFileSync(resolve(__dirname, "fixtures/lens", name), "utf8");
 }
 
 type HttpRoute = (url: string, init: MinimalRequestInit) => MinimalResponse | Promise<MinimalResponse>;

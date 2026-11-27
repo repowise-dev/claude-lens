@@ -46,6 +46,12 @@ describe("callTool", () => {
     expect(host.calls.mcp).toEqual([{ server: "plugin_repowise_repowise", tool: "get_context", args: { targets: ["a.py"] } }]);
   });
 
+  it("calls the server of this repo's own lens plugin", async () => {
+    const host = await warmed(fakeHost({ server: "plugin:lens:repowise", mcp: () => mcpResult({ ok: 1 }) }));
+    expect(await callTool(host, "get_context", { targets: ["a.py"] })).toEqual({ ok: 1 });
+    expect(host.calls.mcp[0]?.server).toBe("plugin:lens:repowise");
+  });
+
   it("starts the call synchronously, inside the caller's hook", async () => {
     const host = await warmed(fakeHost({ mcp: () => new Promise<McpToolResult>(() => undefined) }));
     void callTool(host, "get_context", {}).catch(() => undefined);
